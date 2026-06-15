@@ -1,0 +1,468 @@
+/* Color Variables & Resets */
+:root {
+    --primary-orange: #f25c05;
+    --dark-bg: #121212;
+    --darker-bg: #0a0a0a;
+    --text-light: #f5f5f5;
+    --text-dark: #121212;
+    --font-heading: 'Archivo Black', sans-serif;
+    --font-body: 'Raleway', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--dark-bg);
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* Typography */
+h1, h2, h3, .logo {
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: var(--darker-bg);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    color: var(--primary-orange);
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--primary-orange);
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: var(--primary-orange);
+    color: var(--text-light);
+    text-decoration: none;
+    font-family: var(--font-heading);
+    font-size: 14px;
+    border-radius: 4px;
+    transition: transform 0.3s ease, background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #d94e04;
+    transform: translateY(-3px);
+}
+
+/* Hero Section */
+/* --- REPLACE YOUR EXISTING HERO AND SECTION CSS WITH THIS --- */
+
+/* Fixed Background for Home Page */
+body.home-page {
+    background-image: url('https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); /* Professional workspace/home image */
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Hero Section */
+.hero {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    /* Removed the image from here so the fixed body background shows through */
+    background-color: rgba(18, 18, 18, 0.7); /* Dark overlay to make text readable */
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    color: var(--primary-orange);
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+}
+
+/* Floating Sections with Margins */
+.section {
+    padding: 80px 40px;
+    margin: 100px auto; /* 100px gap on top and bottom so the background peeks through */
+    max-width: 1200px; /* Keeps the sections from touching the absolute edge of the screen */
+    border-radius: 16px; /* Smooth modern corners */
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6); /* Creates a heavy 3D floating effect */
+}
+
+/* Adjust margins on mobile so it looks good on small screens too */
+@media (max-width: 768px) {
+    .section {
+        margin: 50px 15px;
+        padding: 50px 20px;
+    }
+}
+
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.text-black { color: var(--text-dark); }
+.orange-bg { background-color: var(--primary-orange); }
+.dark-bg { background-color: var(--darker-bg); }
+
+/* Grids & Cards */
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+
+.card {
+    background-color: #1e1e1e;
+    padding: 40px 30px;
+    border-radius: 8px;
+    text-align: center;
+    border-top: 4px solid var(--primary-orange);
+    transition: transform 0.3s;
+}
+
+.card:hover { transform: translateY(-10px); }
+.card h3 { color: var(--primary-orange); margin-bottom: 15px; font-size: 1.5rem; }
+
+.dark-card {
+    background-color: var(--dark-bg);
+    border-top: 4px solid var(--darker-bg);
+}
+.dark-card h3 { color: var(--text-light); }
+.dark-card p { color: #aaa; }
+
+/* Features Wrapper */
+.features-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.feature-item {
+    background-color: #1e1e1e;
+    padding: 25px;
+    border-left: 5px solid var(--primary-orange);
+    border-radius: 4px;
+}
+
+.feature-item h3 { margin-bottom: 10px; font-size: 1.2rem; }
+
+/* Footer */
+footer {
+    background-color: var(--primary-orange);
+    color: var(--dark-bg);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+footer h2 { margin-bottom: 10px; font-size: 2rem; }
+.contact-info { margin-top: 20px; font-weight: 600; }
+.contact-info p { margin: 5px 0; }
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.5rem; }
+    .nav-links { display: none; }
+    nav { justify-content: center; }
+}
+
+/* --- NEW ADDITIONS FOR TEAM & FORMS --- */
+
+/* Team Grid Layout (5 Items) */
+.team-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.team-card {
+    /* Calculates width so 3 fit on the top row perfectly */
+    width: calc(33.333% - 20px); 
+    min-width: 250px;
+}
+
+.team-photo {
+    width: 100%;
+    height: 250px;
+    background-color: #2a2a2a;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    font-weight: 600;
+    /* You can replace the background-color with a background-image URL later */
+}
+
+.team-card .role {
+    color: var(--primary-orange);
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+/* Forms Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 15px;
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    color: var(--text-light);
+    border-radius: 4px;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: var(--primary-orange);
+}
+
+select {
+    cursor: pointer;
+    appearance: none;
+}
+
+/* Make sure mobile stacking works for the team */
+@media (max-width: 768px) {
+    .team-card {
+        width: 100%;
+    }
+}
+
+/* --- EXTENDED LANDING PAGE STYLES --- */
+
+/* Stats Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    text-align: center;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    color: var(--text-dark);
+}
+
+.stat-number {
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    line-height: 1;
+}
+
+.stat-label {
+    font-family: var(--font-body);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    letter-spacing: 1px;
+}
+
+/* Pricing Grid Enhancements */
+.price-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.price-card .price {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    color: var(--primary-orange);
+    margin: 20px 0;
+}
+
+.price-card .price span {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    color: #888;
+}
+
+.featured-plan {
+    background-color: var(--darker-bg);
+    border: 3px solid var(--primary-orange);
+    transform: scale(1.05);
+}
+
+.featured-plan h3 {
+    color: var(--text-light);
+}
+
+.featured-plan .price {
+    color: var(--text-light);
+}
+
+.badge {
+    position: absolute;
+    top: -15px;
+    background-color: var(--primary-orange);
+    color: var(--text-light);
+    padding: 5px 15px;
+    font-family: var(--font-heading);
+    font-size: 11px;
+    border-radius: 20px;
+}
+
+.plan-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 30px 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.plan-btn {
+    width: 100%;
+}
+
+/* Testimonials Layout */
+.testimonial-card {
+    text-align: left;
+    padding: 40px;
+}
+
+.avatar-placeholder {
+    width: 60px;
+    height: 60px;
+    background-color: var(--primary-orange);
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.testimonial-text {
+    font-style: italic;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+/* FAQ Accordion Styling */
+.faq-accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.faq-item {
+    background-color: #1e1e1e;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.faq-trigger {
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 22px 30px;
+    text-align: left;
+    color: var(--text-light);
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s;
+}
+
+.faq-trigger:hover {
+    background-color: #252525;
+}
+
+.faq-trigger .arrow {
+    font-family: var(--font-heading);
+    color: var(--primary-orange);
+    transition: transform 0.3s;
+}
+
+.faq-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    background-color: #161616;
+}
+
+.faq-content p {
+    padding: 25px 30px;
+    color: #aaa;
+    margin: 0;
+}
+
+/* Accordion Open State */
+.faq-item.active .faq-content {
+    max-height: 200px; /* Adjust if content gets very long */
+}
+
+.faq-item.active .faq-trigger .arrow {
+    transform: rotate(45deg);
+}
+
+.text-center { text-align: center; }
+
+/* Desktop adjustments for Featured scaling */
+@media (max-width: 768px) {
+    .featured-plan {
+        transform: scale(1);
+    }
+}

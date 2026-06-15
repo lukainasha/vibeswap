@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | VibeSwap</title>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo"><a href="index.html" style="color: inherit; text-decoration: none;">VIBESWAP</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Registration Section -->
+    <section class="section orange-bg" style="min-height: 80vh; display: flex; align-items: center;">
+        <div class="container" style="width: 100%;">
+            <div class="card dark-card" style="max-width: 500px; margin: 0 auto;">
+                <h2 style="font-family: var(--font-heading); color: var(--primary-orange); margin-bottom: 20px; text-transform: uppercase;">Join The Vibe</h2>
+                <p style="color: #aaa; margin-bottom: 30px;">Create your profile and start swapping homes globally.</p>
+                
+                <form action="#" method="POST">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <input type="password" placeholder="Password" required>
+                    <input type="password" placeholder="Confirm Password" required>
+                    
+                    <select required>
+                        <option value="" disabled selected>Select Membership</option>
+                        <option value="basic">Basic (Free)</option>
+                        <option value="premium">Premium Swap</option>
+                    </select>
+
+                    <button type="submit" class="btn" style="width: 100%;">Create Account</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>
